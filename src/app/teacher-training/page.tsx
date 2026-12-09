@@ -176,8 +176,8 @@ export default function TeacherTrainingPage() {
               practitioners, teachers, carers and nurses.
             </p>
             <p className="text-lg text-sage-calm leading-relaxed">
-              You will need at least a year of your own practice. New to meditation? My six-week
-              mindfulness course is the place to begin. Every applicant has a short call with me
+              You will need at least a year of your own practice. New to meditation? Get in touch
+              and we can talk about where to begin. Every applicant has a short call with me
               first, so we both know it is right for you.
             </p>
             </div>

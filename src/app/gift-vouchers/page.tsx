@@ -5,7 +5,7 @@ import Footer from '@/components/layout/Footer'
 export const metadata = {
   title: 'Mindfulness Gift Vouchers',
   description:
-    'Give the gift of calm. Mindfulness gift vouchers from Orla Marie, accredited mindfulness teacher in Inishowen, Co. Donegal, in euro or sterling, for one-to-one sessions or the six-week mindfulness course.',
+    'Give the gift of calm. Mindfulness gift vouchers from Orla Marie, accredited mindfulness teacher in Inishowen, Co. Donegal, in euro or sterling, for one-to-one sessions.',
   alternates: { canonical: '/gift-vouchers' },
 }
 
@@ -25,8 +25,8 @@ const SUGGESTED = [
   {
     euro: '€150',
     sterling: '£130',
-    title: 'Mindfulness Course',
-    text: 'A place on the six-week mindfulness course at The Sliabh Sneacht Centre, starting in January.',
+    title: 'A Generous Gift',
+    text: 'Towards a series of one-to-one sessions, in person in Inishowen or online.',
   },
 ]
 

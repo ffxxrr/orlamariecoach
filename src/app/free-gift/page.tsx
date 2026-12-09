@@ -1,4 +1,3 @@
-import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { FEATURES } from '@/lib/features'
 import Navbar from '@/components/layout/Navbar'
@@ -65,16 +64,10 @@ export default function FreeGiftPage() {
 
         <section className="py-16 px-6 bg-living-green/20">
           <div className="max-w-2xl mx-auto text-center">
-            <p className="text-lg text-sage-calm leading-relaxed mb-8">
+            <p className="text-lg text-sage-calm leading-relaxed">
               Go gently. You are always in charge of your practice: keep your eyes open if you
               prefer, move whenever you need to, and stop at any time.
             </p>
-            <Link
-              href="/mindfulness-course"
-              className="text-forest-deep font-medium uppercase tracking-wider text-sm underline hover:no-underline"
-            >
-              Six-week mindfulness course, starting January
-            </Link>
           </div>
         </section>
       </main>

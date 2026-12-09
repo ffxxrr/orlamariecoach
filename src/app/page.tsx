@@ -42,7 +42,7 @@ export default function HomePage() {
         {/* Hero - Full viewport with Sora video */}
         <Hero />
 
-        {/* Coming up - January course and Christmas vouchers (hide themselves after their dates) */}
+        {/* Coming up - seasonal highlights (hide themselves after their dates) */}
         <ComingUp />
 
         {/* The Invitation - Breathing intro */}

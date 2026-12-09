@@ -7,7 +7,8 @@ import { ArrowFlow } from '@/components/brand/CelticIcons'
 
 // Seasonal highlights shown just under the hero. Each one hides itself after its end date,
 // so nothing goes stale on the live site if it isn't removed in time.
-const COURSE_UNTIL = new Date('2027-01-12T23:59:59Z')
+// The January 2027 course is fully booked (9 Dec 2026), so its card is switched off.
+const COURSE_UNTIL = new Date('2026-12-08T23:59:59Z')
 const VOUCHERS_UNTIL = new Date('2026-12-20T23:59:59Z')
 
 function stillShowing(until: Date) {
@@ -60,7 +61,7 @@ export default function ComingUp() {
                 Give the gift of calm this Christmas
               </h2>
               <p className="text-sage-calm text-lg leading-relaxed mb-6 flex-1">
-                Mindfulness gift vouchers for a session, the January course, or any amount you choose. Please order by 20 December.
+                Mindfulness gift vouchers for a session or any amount you choose. Please order by 20 December.
               </p>
               <Link
                 href="/gift-vouchers"
