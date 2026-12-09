@@ -17,7 +17,7 @@ function stillShowing(until: Date) {
 
 export default function ComingUp() {
   const { trackNavigation } = useEventTracker()
-  const [showCourse, setShowCourse] = useState(true)
+  const [showCourse, setShowCourse] = useState(false)
   const [showVouchers, setShowVouchers] = useState(true)
 
   useEffect(() => {
