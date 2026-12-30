@@ -1,0 +1,46 @@
+/* Made by design/build-tokens.js from tokens.json. Change tokens.json, not this file. */
+:root {
+  --om-color-cream: #FFFCF1;
+  --om-color-burgundy: #56140F;
+  --om-color-olive: #6E5A2F;
+  --om-color-gold: #C9A475;
+  --om-color-peach: #F1CBB8;
+  --om-color-peach-soft: #F9E6D7;
+  --om-color-white: #FFFFFF;
+  --om-color-text: #000000;
+  --om-color-moss: #1E3A2F;
+  --om-font-heading: 'Crimson Pro', Georgia, serif;
+  --om-font-body: 'Inter', system-ui, sans-serif;
+  --om-text-hero: 4.5rem;
+  --om-text-h1: 3rem;
+  --om-text-h2: 2.25rem;
+  --om-text-h3: 1.5rem;
+  --om-text-body: 1.125rem;
+  --om-text-label: 0.875rem;
+  --om-print-cover: 38pt;
+  --om-print-h1: 30pt;
+  --om-print-h2: 24pt;
+  --om-print-h3: 15pt;
+  --om-print-intro: 15pt;
+  --om-print-body: 9.6pt;
+  --om-print-label: 7.5pt;
+  --om-print-small: 8pt;
+  --om-leading-heading: 1.15;
+  --om-leading-body: 1.55;
+  --om-leading-web: 1.8;
+  --om-label-tracking: 0.18em;
+  --om-space-xs: 0.5rem;
+  --om-space-sm: 1rem;
+  --om-space-md: 1.5rem;
+  --om-space-lg: 2rem;
+  --om-space-xl: 3rem;
+  --om-space-2xl: 4rem;
+  --om-space-page-margin: 18mm;
+  --om-radius-card: 12px;
+  --om-radius-panel: 16px;
+  --om-radius-button: 50px;
+  --om-print-radius-card: 3mm;
+  --om-print-radius-panel: 4mm;
+  --om-line-thin: 1px solid #F1CBB8;
+  --om-line-rule: 1px solid #C9A475;
+}

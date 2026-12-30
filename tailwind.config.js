@@ -1,3 +1,6 @@
+// Brand colours live in design/tokens.json, shared with the course slides, workbook and print pieces.
+const { color } = require('./design/tokens.json')
+
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
@@ -13,16 +16,16 @@ module.exports = {
       },
       colors: {
         // Orla's New Color Palette (October 2025)
-        'forest-deep': '#56140F',      // Deep Brown/Burgundy - Primary dark, CTAs
-        'sage-calm': '#6E5A2F',        // Dark Olive Brown - Secondary dark, text
-        'living-green': '#C9A475',     // Golden Brown - Primary brand color
-        'ocean-breath': '#C9A475',     // Mapped to Golden Brown for consistency
-        'earth-warmth': '#F1CBB8',     // Warm Peach - Accents, highlights
-        'pure-light': '#FFFCF1',       // Cream/Off-white - Backgrounds
-        'deep-text': '#000000',        // Black - Primary text
-        'medium-text': '#6E5A2F',      // Dark Olive Brown - Secondary text
-        'light-border': '#F1CBB8',     // Warm Peach - Borders, dividers
-        'footer-moss': '#1E3A2F',      // Dark velvet green - Footer background
+        'forest-deep': color.burgundy.value,      // Deep Brown/Burgundy - Primary dark, CTAs
+        'sage-calm': color.olive.value,        // Dark Olive Brown - Secondary dark, text
+        'living-green': color.gold.value,     // Golden Brown - Primary brand color
+        'ocean-breath': color.gold.value,     // Mapped to Golden Brown for consistency
+        'earth-warmth': color.peach.value,     // Warm Peach - Accents, highlights
+        'pure-light': color.cream.value,       // Cream/Off-white - Backgrounds
+        'deep-text': color.text.value,        // Black - Primary text
+        'medium-text': color.olive.value,      // Dark Olive Brown - Secondary text
+        'light-border': color.peach.value,     // Warm Peach - Borders, dividers
+        'footer-moss': color.moss.value,      // Dark velvet green - Footer background
       },
       spacing: {
         'xs': '0.5rem',

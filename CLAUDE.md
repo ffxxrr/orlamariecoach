@@ -106,7 +106,7 @@ Public pages render without a database. Only the admin dashboard, feedback and a
 
 ## Design System
 
-Use the `orla-marie-design` skill for any visual work.
+Use the `orla-marie-design` skill for any visual work. Colours, fonts, sizes and spacing come from `design/tokens.json` for everything, on and off the website (slides, workbooks, posters, handouts).
 
 ### Color Palette (Orla Approved)
 ```javascript

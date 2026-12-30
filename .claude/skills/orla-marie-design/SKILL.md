@@ -7,6 +7,16 @@ description: Create distinctive, calming frontend interfaces for OrlaMarieCoach 
 
 This skill guides creation of frontend interfaces for Orla Marie's meditation coaching website. Every component should feel like walking through an ancient Irish forest - grounded, peaceful, warm, and timeless.
 
+## Design tokens: start here
+
+`design/tokens.json` is the single source for colours, fonts, sizes, spacing and corners, for the website and for everything else Orla makes: slides, workbooks, posters, handouts, brochures, invoices. Never type a brand colour or font by hand.
+
+- Web and print HTML: include `design/tokens.css` and use `var(--om-...)`.
+- Slides and scripts: `require` `design/tokens.json`. The six-week course builders in `private/courses/mindfulness` are the worked example.
+- After changing a value: `node design/build-tokens.js`, then rebuild what uses it.
+- Small labels on cream are olive, not gold (gold is too pale to read).
+- PowerPoint files need the fonts saved inside them: `private/courses/mindfulness/finish-decks.ps1`.
+
 ## Brand Essence
 
 **Who:** Orla Marie - Irish meditation coach from Donegal, 30 years practice, 500+ clients
