@@ -2,8 +2,8 @@
 title: The 8th of December, when Christmas begins
 date: 2026-12-08
 description: Today is the 8th, the day the tree traditionally goes up in Ireland. Here's my way of putting up the decorations slowly, one memory at a time.
-image: /images/blog/christmas-begins-on-the-8th.jpg
-imageAlt: Orla Marie smiling with her arms folded, standing in front of a dark green wooden door
+image: /images/blog/christmas-fireside.jpg
+imageAlt: A fire burning in a stone fireplace in a dark, cosy living room, with a basket of logs beside it
 ---
 
 Today is the 8th of December, the Feast of the Immaculate Conception. For generations in Ireland, this was the day Christmas properly started.

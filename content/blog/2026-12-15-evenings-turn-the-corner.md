@@ -2,8 +2,8 @@
 title: The evenings have turned the corner
 date: 2026-12-15
 description: The earliest sunset of the year came and went this weekend, and the evenings are starting to stretch. Here's my five-minute dusk sit at the window, before the lamps go on.
-image: /images/blog/evenings-turn-the-corner.jpg
-imageAlt: Orla Marie sitting outdoors in a dark jacket, looking out at a soft grey sky
+image: /images/blog/dusk-over-the-fields.jpg
+imageAlt: Soft pink and blue sky at dusk over green hills and stone-walled fields, with low mist in the valley
 ---
 
 Sunday was St Lucy's Day. On the old calendar, before the dates were shifted in 1752, the 13th of December was counted as the shortest day of the year. Her name comes from the Latin for light.

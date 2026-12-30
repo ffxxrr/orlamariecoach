@@ -2,8 +2,8 @@
 title: A big full moon for Christmas Eve
 date: 2026-12-22
 description: The closest full moon since 2018 lands this week, just in time for Christmas Eve. Here's my moon minute, for when you need five breaths away from the wrapping.
-image: /images/blog/a-big-moon-for-christmas-eve.jpg
-imageAlt: Orla Marie in a dark jumper, sitting under a wooden shelter outdoors and looking up and away to the side
+image: /images/blog/standing-stones-by-night.jpg
+imageAlt: Old standing stones in a frosty field at night, in soft blue light, with hills behind
 ---
 
 Look up tomorrow night, if the clouds let you. The last full moon of the year arrives in the early hours of Thursday morning, Christmas Eve, and it's a big one. The moon hasn't been this close to us when full since January 2018.

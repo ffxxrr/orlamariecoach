@@ -2,8 +2,8 @@
 title: The day nobody started anything
 date: 2026-12-29
 description: Yesterday was the cross day of the year, when the old people wouldn't start a job for love nor money. Here's how I'd borrow their rule for one quiet day this week.
-image: /images/blog/start-nothing-day.jpg
-imageAlt: Orla Marie in a white blouse and jeans, sitting back on a grey sofa beside a window and a big leafy plant
+image: /images/blog/meava-on-the-sofa.jpg
+imageAlt: Meava the tabby cat sitting on a sofa in a patch of sunlight, eyes nearly closed, with a pink fluffy cushion behind her
 ---
 
 There was a time in Ireland when you wouldn't dream of starting a job on the 28th of December. You didn't get married on it or move house, and you didn't open the ground with a plough either.
