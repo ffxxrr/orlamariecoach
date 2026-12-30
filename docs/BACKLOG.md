@@ -593,6 +593,7 @@ This is the living backlog. Update it each session.
 
 | Date | Focus | Outcome |
 |------|-------|---------|
+| 2026-12-30 | **Blog and design tokens (staging only)** | Orla asked to drop the unpublished 15, 22 and 29 Dec posts and start the blog afresh in the New Year (still in git at d477b91). 8 Dec post stays, with a new picture. Shared design tokens added in design/. Release v2026.12.30 was cancelled before it built, so nothing went live. |
 | 2026-11-21 | **Release v2026.11.21** | Programmes: new Mindful Nature Walks section (Orla's trail and mountain photos, barefoot grounding, mindful eating), with a 'Mindful nature walk' contact form option. Also live: removal of unused large files (19 Nov). The teacher training draft is still hidden on live (404), staging only. |
 | 2026-11-22 | **Release v2026.11.22** | Free gift sign-up switched on for live: The Tree Within (14 min, soft piano) plus the five practices guide. MailerLite sending domain authenticated (Conal added DKIM, SPF and verification records in Namecheap); "Free gift welcome email" automation activated. |
 | 2026-11-22 | **Release v2026.11.22-2** | Home page photos strengthened: green door portrait (One-to-One), classroom (Schools), Orla's team photo cropped in a wide frame (Workplace), and a new Mindful Nature Walks section with the trail photo. |
